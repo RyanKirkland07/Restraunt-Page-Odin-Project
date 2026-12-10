@@ -1,31 +1,40 @@
 import "./styles.css"
 import { homeDiv } from "./home.js";
-const CONTENT = document.querySelector("#content");
+import { contactDiv } from "./contact.js";
+
 
 // functions to load each page
 function createHome(){
-    if(CONTENT.children.length > 0){
-        CONTENT.removeChild(CONTENT.firstChild);
+    let CONTENT = document.querySelector("#content");
+    let count = CONTENT.children.length;
+    if(count > -1){
+       CONTENT.removeChild(CONTENT.firstChild);
+       console.log("test");
     }
     CONTENT.appendChild(homeDiv);
 }
 
 function createMenu(){
-    if(CONTENT.children.length > 0){
+    let CONTENT = document.querySelector("#content");
+    let count = CONTENT.children.length;
+    if(count > -1){
         CONTENT.removeChild(CONTENT.firstChild);
     }
 }
 
 function createContact(){
-    if(CONTENT.children.length > 0){
+    let CONTENT = document.querySelector("#content");
+    let count = CONTENT.children.length;
+    if(count > -1){
         CONTENT.removeChild(CONTENT.firstChild);
     }
+    CONTENT.appendChild(contactDiv);
 }
 
 // button listeners
-let homeBtn = document.querySelector("#home");
-let contactBtn = document.querySelector("#contact");
-let menuBtn = document.querySelector("#menu");
+let homeBtn = document.querySelector("#homeBtn");
+let contactBtn = document.querySelector("#contactBtn");
+let menuBtn = document.querySelector("#menuBtn");
 
 homeBtn.addEventListener('click', createHome);
 contactBtn.addEventListener('click', createContact);

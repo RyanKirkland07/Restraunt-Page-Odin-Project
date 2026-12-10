@@ -1,9 +1,13 @@
-h1,h2{
-    text-align: center;
+*{
+    font-family: Papyrus, fantasy;
 }
 
-p{
-    font-family: Papyrus, fantasy;
+body{
+    background-color: lightyellow;
+}
+
+h1,h2{
+    text-align: center;
 }
 
 .circle{

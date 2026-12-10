@@ -1,33 +1,23 @@
 import "./styles.css"
 import { homeDiv } from "./home.js";
 import { contactDiv } from "./contact.js";
+import { menuDiv } from "./menu.js";
 
+let CONTENT = document.querySelector("#content");
 
 // functions to load each page
 function createHome(){
-    let CONTENT = document.querySelector("#content");
-    let count = CONTENT.children.length;
-    if(count > -1){
-       CONTENT.removeChild(CONTENT.firstChild);
-       console.log("test");
-    }
+    CONTENT.replaceChildren();
     CONTENT.appendChild(homeDiv);
 }
 
 function createMenu(){
-    let CONTENT = document.querySelector("#content");
-    let count = CONTENT.children.length;
-    if(count > -1){
-        CONTENT.removeChild(CONTENT.firstChild);
-    }
+    CONTENT.replaceChildren();
+    CONTENT.appendChild(menuDiv);
 }
 
 function createContact(){
-    let CONTENT = document.querySelector("#content");
-    let count = CONTENT.children.length;
-    if(count > -1){
-        CONTENT.removeChild(CONTENT.firstChild);
-    }
+    CONTENT.replaceChildren();
     CONTENT.appendChild(contactDiv);
 }
 

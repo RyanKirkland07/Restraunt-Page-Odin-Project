@@ -1,16 +1,9 @@
-import "./styles.css";
-
 // create home div
 let homeDiv = document.createElement("div");
 homeDiv.id = "home";
 
-// create heading element
-let newElement = document.createElement("h1");
-newElement.textContent = "Odin Restraunt";
-homeDiv.append(newElement);
-
 // create p element for info
-newElement = document.createElement("p");
+let newElement = document.createElement("p");
 newElement.textContent = "At Odin Restraunt, We Make The Best Food, With The Best Service";
 homeDiv.append(newElement);
 
